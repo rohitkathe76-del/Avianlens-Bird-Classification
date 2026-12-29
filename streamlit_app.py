@@ -12,6 +12,10 @@ st.set_page_config(page_title="AvianLens", page_icon="🪶", layout="wide")
 
 @st.cache_resource(show_spinner="Loading models...")
 def load_models():
+    if not os.path.exists("bird_model_combined.keras"):
+        import urllib.request
+        url = "https://github.com/rohitkathe76-del/Avianlens-Bird-Classification/releases/download/v1/bird_model_combined.keras"
+        urllib.request.urlretrieve(url, "bird_model_combined.keras")
     model = keras.models.load_model("bird_model_combined.keras")
     with open("class_names.json") as f:
         class_names = json.load(f)
