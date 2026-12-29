@@ -54,8 +54,8 @@ The trained model is stored in [Releases](../../releases) and downloaded by the 
 
 ## Run locally
 ```bash
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
-cd YOUR_REPO
+git clone https://github.com/rohitkathe76-del/Avianlens-Bird-Classification.git
+cd Avianlens-Bird-Classification
 pip install -r requirements.txt
 streamlit run streamlit_app.py
 ```
