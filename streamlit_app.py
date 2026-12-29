@@ -57,7 +57,7 @@ def card(number, probs):
     order = np.argsort(probs)[::-1][:3]
     best = order[0]
     conf = probs[best] * 100
-    sure = conf >= 50
+    sure = conf >= 40
     title = class_names[best] if sure else "Not sure"
     out = (f'<div class="card"><small>BIRD {number}</small><h2>{html.escape(title)}</h2>'
            f'<span class="badge {"" if sure else "low"}">Confidence {conf:.1f}%</span>'
